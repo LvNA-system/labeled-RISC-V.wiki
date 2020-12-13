@@ -17,7 +17,7 @@ sudo -H pip3 install pyfdt
 wget https://github.com/LvNA-system/labeled-RISC-V/releases/download/v0.1.0/riscv-toolchain-2018.05.24.tar.gz
 tar xf riscv-toolchain-2018.05.24.tar.gz
 export RISCV=`realpath ./riscv-toolchain-2018.05.24`
-export PATH=$RISCV:bin/$PATH
+export PATH=$RISCV/bin:$PATH
 
 # Prepare labeled-RISC-V repo
 git clone https://github.com/LvNA-system/labeled-RISC-V.git
